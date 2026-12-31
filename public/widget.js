@@ -8,38 +8,38 @@
     button { border: 0; cursor: pointer; }
     button:disabled { opacity: .5; }
     #open, #panel { position: fixed; right: 16px; z-index: 99999; }
-    #open { bottom: 16px; padding: 12px 18px; border-radius: 999px; background: #0f766e; color: #fff; }
+    #open { bottom: 16px; padding: 12px 18px; border-radius: 999px; background: #9f1239; color: #fff; }
     #panel { bottom: 16px; width: min(440px, calc(100vw - 32px)); height: min(650px, calc(100vh - 32px));
       display: flex; flex-direction: column; background: #fff; color: #111827; border-radius: 12px; box-shadow: 0 8px 30px #0003; overflow: hidden; }
     #panel[hidden], #open[hidden] { display: none; }
     header { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px 6px 22px; }
-    header b { font-weight: 700; font-style: italic; color: #14284b; }
+    header b { font-weight: 700; font-style: italic; color: #4c0519; }
     #close { width: 36px; height: 36px; border-radius: 50%; background: #666; color: #fff; font-size: 24px; line-height: 1; }
     #scroll { flex: 1; overflow-y: auto; padding: 8px 22px; }
-    .note { background: #dfeaea; border-radius: 14px; padding: 12px 10px; margin: 20px 0 28px; }
+    .note { background: #fbe8ec; border-radius: 14px; padding: 12px 10px; margin: 20px 0 28px; }
     .link { padding: 0; background: none; color: inherit; text-decoration: underline; }
     h3 { margin: 0 0 14px; font-weight: 700; }
     #chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    #chips button { padding: 6px 18px; border-radius: 999px; background: #fae3d3; color: #9a4f12; }
+    #chips button { padding: 6px 18px; border-radius: 999px; background: #fdecc8; color: #854d0e; }
     #log { display: flex; flex-direction: column; gap: 8px; }
-    #log p { margin: 0; padding: 8px 12px; border-radius: 12px; max-width: 85%; align-self: flex-start; white-space: pre-wrap; overflow-wrap: anywhere; background: #eef2f2; }
-    #log p.user { align-self: flex-end; background: #fae3d3; }
+    #log p { margin: 0; padding: 8px 12px; border-radius: 12px; max-width: 85%; align-self: flex-start; white-space: pre-wrap; overflow-wrap: anywhere; background: #f4f1f2; }
+    #log p.user { align-self: flex-end; background: #fdecc8; }
     form { display: flex; gap: 8px; padding: 12px 22px 16px; }
     input { flex: 1; min-width: 0; padding: 9px 22px; font-size: 16px; border: 1px solid #d1d5db; border-radius: 999px; }
-    #send { width: 42px; height: 42px; border-radius: 50%; background: #0f766e; color: #fff; font-size: 22px; line-height: 1; }
+    #send { width: 42px; height: 42px; border-radius: 50%; background: #9f1239; color: #fff; font-size: 22px; line-height: 1; }
   </style>
-  <div id="panel" hidden role="dialog" aria-label="AI dental assistant">
+  <div id="panel" hidden role="dialog" aria-label="AI restaurant assistant">
     <header><span>Ask our <b>AI assistant</b></span><button id="close" aria-label="Close chat">×</button></header>
     <div id="scroll">
-      <div>Hello! 👋<br>I’m your digital dental assistant, ready to answer your questions.</div>
-      <div class="note">For an answer about your own teeth, <button class="link" data-q="I want to book a Complete Examination.">book a Complete Examination</button> and ask our experienced dental team. Your smile, our passion!</div>
+      <div>Hello! 👋<br>I’m your digital restaurant assistant, ready to answer your questions.</div>
+      <div class="note">Hungry or planning a visit? <button class="link" data-q="I want to book a table.">Book a table</button> and our team will confirm it.</div>
       <h3>Popular suggestions</h3>
       <div id="chips">
-        <button data-q="Tell me about Digital Smile Design.">Digital Smile Design</button>
-        <button data-q="I want to book an appointment.">I want to book an appointment.</button>
-        <button data-q="Acute toothache – what do I do?">Acute toothache – what do I do?</button>
-        <button data-q="I want to change my time.">I want to change my time.</button>
-        <button data-q="Where can I find prices?">Where can I find prices?</button>
+        <button data-q="Show me the menu">Show me the menu</button>
+        <button data-q="I want to book a table.">I want to book a table</button>
+        <button data-q="I want to order delivery.">I want to order delivery</button>
+        <button data-q="What deals do you have?">What deals do you have?</button>
+        <button data-q="I have a food allergy.">I have a food allergy</button>
       </div>
       <div id="log" aria-live="polite"></div>
     </div>
