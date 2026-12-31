@@ -1,1 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Chat Assistant for Restaurants | Bilal Arshad</title>
+<meta name="description" content="Add an AI chat assistant to your restaurant website to answer guest questions, collect booking requests and handle enquiries even when your team is busy.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#082f35;--teal:#0b5c63;--mint:#8ff0cf;--paper:#f3fbf9;--white:#fff;--sun:#ffd166}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,6vw,4.3rem)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:28px}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{background:var(--ink);color:var(--white)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:20px;padding-bottom:20px;font-weight:600}
+a{color:inherit}
+.btn{display:inline-block;padding:13px 24px;border-radius:40px;background:var(--sun);color:var(--ink);font-weight:600;text-decoration:none}
+.btn.line{background:transparent;color:inherit;border:2px solid currentColor}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:80px}
+.hero p{margin:22px 0 30px;color:#cdebe5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.chat{background:var(--white);color:var(--ink);border-radius:28px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.chat small{text-align:center;color:#4d7176}
+.msg{padding:11px 16px;border-radius:18px;max-width:85%}
+.pt{align-self:flex-end;background:var(--teal);color:var(--white);border-bottom-right-radius:4px}
+.ai{background:#dcf7ee;border-bottom-left-radius:4px}
+section{padding-top:72px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.cols div{border-top:4px solid var(--teal);padding-top:16px}
+h3{font-size:1.3rem;margin-bottom:8px}
+ol{padding-left:22px}li{margin-bottom:14px}
+pre{background:var(--ink);color:var(--mint);padding:18px;border-radius:12px;overflow-x:auto}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.plan{background:var(--white);border:2px solid #c9e8df;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.plan .btn{margin-top:auto}
+details{border-bottom:1px solid #b9ddd3;padding:16px 0}
+summary{font-weight:600;cursor:pointer}
+.end{margin-top:80px;background:var(--mint);text-align:center;padding:64px 22px}
+.end .btn{background:var(--ink);color:var(--white);margin-top:8px}
+footer{text-align:center;padding:28px 22px 100px}
+@media(max-width:760px){.hero,.cols,.plans{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap"><span>Bilal Arshad, AI Engineer</span><a href="#plans">See packages</a></nav>
+  <div class="wrap hero">
+    <div>
+      <h1>Your restaurant gets busy. Your chat keeps serving.</h1>
+      
+      <h2>For Demo Click on</h2> <div class="actions"><a class="btn">Chat with us</a></div> <h2>to chat with the assistant.</h2>
+      <p>Add an AI chat assistant to your restaurant website, so guests can ask about your menu, opening hours, location and table bookings when your team is busy or the restaurant is closed.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/923009797419?text=Hi%2C%20I%20want%20the%20chat%20assistant%20for%20my%20restaurant." target="_blank" rel="noopener">Get it for your restaurant</a>
+        <a class="btn line" href="#how">See how it works</a>
+      </div>
+    </div>
+    <div class="chat" aria-label="Sample conversation">
+      <small>Sample conversation, 11:42 pm</small>
+      <div class="msg pt">Hi, do you have a table for four tomorrow evening?</div>
+      <div class="msg ai">I can send a booking request to the restaurant team. What time would you prefer, and what name and phone number should they use?</div>
+      <div class="msg pt">Around 7:30 pm. I'm Sara, 0300 0000000.</div>
+      <div class="msg ai">Thanks, Sara. I’ll pass your request to the team. Your table is not confirmed until the restaurant replies.</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Better guest service, less pressure on your team</h2>
+    <div class="cols">
+      <div><h3>Guest questions answered</h3><p>Guests can ask about your menu, opening hours, address and services without waiting for staff to become available.</p></div>
+      <div><h3>Fewer repeated enquiries</h3><p>Let chat handle common questions about menu items, dietary information, opening hours, parking and location.</p></div>
+      <div><h3>Set up around your restaurant</h3><p>I tailor the answers to your menu, opening hours, location, policies and contact details.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>Live on your website in three steps</h2>
+    <ol>
+      <li>Send me your menu, opening hours, booking process and common guest questions.</li>
+      <li>I set up your assistant and you test it.</li>
+      <li>I install it for you.</li>
+    </ol>
+  </section>
+
+  <section id="plans">
+    <h2>Choose your package</h2>
+    <div class="plans">
+      <div class="plan"><h3>Starter</h3><p>The chat assistant set up with your restaurant’s menu, business information and FAQs, plus your install line.</p><a class="btn" href="https://wa.me/923009797419?text=Please%20send%20me%20the%20Starter%20package%20price." target="_blank" rel="noopener">Ask for Starter price</a></div>
+      <div class="plan"><h3>Done for you</h3><p>Everything in Starter, plus installation on your website and help with later menu or content updates.</p><a class="btn" href="https://wa.me/923009797419?text=Please%20send%20me%20the%20Done%20for%20you%20price." target="_blank" rel="noopener">Ask for full-service price</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions restaurant owners ask</h2>
+    <details><summary>Can it take table bookings?</summary><p>It can collect booking requests and pass them to your team. A booking should only be treated as confirmed after your restaurant verifies availability and replies.</p></details>
+    <details><summary>Will it work with my current website?</summary><p>It installs with a script line, which most website builders allow. I check yours before you buy.</p></details>
+    <details><summary>Can guests ask about menu items and dietary needs?</summary><p>Yes. It can answer using the menu and dietary information you provide. For allergies or serious dietary concerns, guests should confirm directly with your restaurant before ordering.</p></details>
+  </section>
+</main>
+
+<div class="end">
+  <h2>See it answer for your restaurant</h2>
+  <p>Message me for a demo.</p>
+  <a class="btn" href="https://wa.me/923009797419?text=I%27d%20like%20a%20demo%20for%20my%20restaurant." target="_blank" rel="noopener">Book a demo on WhatsApp</a>
+</div>
+<footer>Bilal Arshad, Digital Marketer &amp; AI Engineer · <a href="mailto:bilalarshad@digiskillzsolutions.com">bilalarshad@digiskillzsolutions.com</a></footer>
+
+<script src="widget.js"></script>
+</body>
+</html>
 
