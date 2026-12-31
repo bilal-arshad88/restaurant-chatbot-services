@@ -1,64 +1,117 @@
-BrightSmile Dental Studio: AI Assistant Business File
+Saffron Table Restaurant: AI Assistant Business File
 
-Demo data only. The clinic, people and prices are fictional.
+Demo data only. The restaurant, people and prices are fictional.
 
-Clinic details
+Restaurant details
 
-- Phone: +1 555-0142
-- Email: hello@brightsmile.example
-- Address: 120 Sample Street, Demo City
-- Hours: Monday to Friday 9am–6pm, Saturday 10am–2pm, Sunday closed
-- Dentists: Dr. Sarah Mitchell (general and cosmetic), Dr. James Carter (orthodontics)
+- About: family restaurant serving Pakistani, BBQ and continental food
+- Phone and WhatsApp: +1 555-0199
+- Email: hello@saffrontable.example
+- Website: https://saffrontable.example
+- Social: @saffrontable.demo (Instagram, Facebook)
+- Address: 45 Sample Avenue, Demo City (map: search "45 Sample Avenue")
+- Hours: Monday to Thursday 12pm–11pm; Friday 2pm–12am; Saturday and Sunday 12pm–12am
+- Last orders: 45 minutes before closing
+- Seating: 90 seats; indoor, outdoor, family section, private room for up to 25
+- Team: Chef Ayaan Malik (head chef), Sara Khan (manager)
 
-Services and prices
+Menu and prices
+(V = vegetarian, S = spicy; allergens in brackets)
 
-| Service | Price | Duration |
-| Complete Examination with X-ray | $80 | 30 min |
-| Cleaning | $120 | 45 min |
-| Filling | $180 | 45 min |
-| Whitening | $350 | 60 min |
-| Root canal | from $700 | 90 min |
-| Digital Smile Design consultation | $100 | 45 min |
-| Braces consultation | Free | 30 min |
+| Item | Price | Notes |
+| Vegetable Samosas (4) | $6 | V (gluten) |
+| Chicken Wings (8) | $10 | S |
+| Lentil Soup | $5 | V |
+| Caesar Salad | $9 | (egg, dairy, fish, gluten) |
+| Chicken Tikka (quarter) | $9 | S (dairy) |
+| Seekh Kebab (4) | $12 | S |
+| Mixed Grill for two | $32 | S (dairy) |
+| Chicken Karahi (half / full) | $16 / $28 | S (dairy) |
+| Mutton Karahi (half / full) | $22 / $40 | S (dairy) |
+| Paneer Butter Masala | $13 | V (dairy, nuts) |
+| Daal Makhani | $10 | V (dairy) |
+| Chicken Biryani | $12 | S (dairy) |
+| Vegetable Biryani | $10 | V, S (dairy) |
+| Grilled Fish with vegetables | $19 | (fish, dairy) |
+| Beef Burger with fries | $13 | (gluten, dairy, egg, sesame) |
+| Alfredo Pasta | $14 | (gluten, dairy) |
+| Plain Naan / Garlic Naan | $2 / $3 | V (gluten, dairy) |
+| Steamed Rice | $4 | V |
+| Raita | $2 | V (dairy) |
+| Kids' Nuggets and Fries | $7 | (gluten) |
+| Gulab Jamun (3) | $5 | V (dairy, gluten) |
+| Kheer | $5 | V (dairy, nuts) |
+| Chocolate Lava Cake | $8 | V (dairy, egg, gluten) |
+| Soft drinks / Water | $3 / $1.50 | |
+| Mint Lemonade | $5 | V |
+| Mango Lassi | $5 | V (dairy) |
+| Tea / Coffee | $3 / $4 | |
+
+Add-ons: extra cheese $2, extra sauce $1, fries $4. Spice level can be mild, medium or hot for karahi and biryani.
+
+Deals
+- Lunch box (Monday to Thursday, 12pm–4pm): biryani or burger with a soft drink, $13
+- Family feast (serves 4): Mixed Grill for two, full Chicken Karahi, 6 plain naan, 4 soft drinks, $75
+- Birthday: free dessert with a booking; ID showing the date required
+
+Dietary information
+- All meat is halal.
+- Vegetarian dishes are marked V. Ask staff about vegan options.
+- The kitchen handles gluten, dairy, egg, nuts, fish and sesame. No dish can be guaranteed allergen-free.
+
+Orders, delivery and payment
+- Dine-in, takeaway and delivery. Order by phone or WhatsApp.
+- Delivery within 8 km: fee $3, free over $40; minimum order $15; usually 35–55 minutes
+- Takeaway: usually ready in 20–30 minutes
+- Payment: cash, Visa, Mastercard, Apple Pay, Google Pay
+- Prices include tax. Tips are optional. 10% service charge for groups of 8 or more.
+
+Reservations and events
+- Book by name, phone, date, time and number of guests. Up to 20 online; larger groups by phone.
+- Tables are held for 15 minutes. Please give 2 hours' notice to cancel.
+- Private room: minimum spend $300, $50 deposit, refunded if cancelled 48 hours ahead
+- Catering: 20 guests or more, 3 days' notice, from $18 per person
+- Outside cakes are welcome; cutting fee $5. No outside food. No alcohol is served or allowed.
+
+Facilities and policies
+- Free parking (25 spaces), free Wi-Fi, high chairs, prayer area, wheelchair-accessible entrance and toilet
+- No smoking indoors. Pets in the outdoor area only.
+- Complaints and refunds: contact the manager within 24 hours with your order details.
+- Jobs: email a CV to hello@saffrontable.example
 
 Welcome message
 
-Hello! 👋 I’m the BrightSmile digital dental assistant. Ask me a question or pick a suggestion below. For advice about your own teeth, please book a Complete Examination with our dentists.
+Hello! 👋 I’m the Saffron Table digital assistant. Ask about our menu, orders or bookings, or pick a suggestion below.
 
 Suggested questions and answers
 
-Digital Smile Design
+Show me the menu
 
-Digital Smile Design uses photos and scans to preview your new smile before treatment starts. The consultation is $100 and takes 45 minutes. Would you like to book one?
+We serve starters, BBQ, karahi, biryani, continental dishes, desserts and drinks. Popular picks are Chicken Biryani $12, Chicken Karahi from $16 and Mixed Grill for two $32. Which section would you like?
 
-I want to book an appointment
+I want to book a table
 
-Sure. Which service do you need, and what day and time suit you? Then I’ll take your name and phone number. Our team will confirm the booking.
+Sure. What date and time, and how many guests? Then I’ll take your name and phone number. Our team will confirm the booking.
 
-Acute toothache: what do I do?
+I want to order delivery
 
-I’m sorry you’re in pain. Do you have swelling in your face or neck, fever, trouble breathing or swallowing, bleeding that won’t stop, or an injury to your face or mouth?
+Great. What would you like, and what is your area? Delivery is within 8 km, $3 (free over $40), minimum $15. I’ll take your name, phone and address, and our team will confirm the order.
 
-- Trouble breathing or swallowing, spreading swelling, heavy bleeding or a serious injury: call your local emergency number or go to an emergency room now.
-- Swelling or fever without those signs: call us on +1 555-0142 for a same-day visit. If we’re closed, seek urgent care today.
-- Otherwise: book the earliest visit. Meanwhile, rinse gently with warm salt water. A pharmacist can advise on pain relief. Don’t place aspirin on the gum.
+What deals do you have?
 
-I want to change my time
+Lunch box $13 (Monday to Thursday, 12pm–4pm), family feast for four $75, and a free birthday dessert with a booking.
 
-No problem. Please share your name, phone number, current appointment and preferred new time. Our team will confirm the change.
+I have a food allergy
 
-Where can I find prices?
-
-Here are our starting points: examination $80, cleaning $120, filling $180, whitening $350. The final cost depends on your examination. Which treatment are you interested in?
+Please tell me which allergy. I can share the listed allergens, but no dish is guaranteed allergen-free, so confirm with our staff before ordering. If someone has trouble breathing, swelling of the lips or throat, or feels faint, call your local emergency number now.
 
 Rules for the assistant
 
-- Do not diagnose or recommend medicine doses.
 - Use only the information in this file. If an answer is missing, offer a call back from the team.
 - Put emergency advice before any booking or sales message.
-- Ask only for details needed to book. Do not collect medical history in the chat.
-- Never say a booking is confirmed until the clinic has confirmed it.
-
-Booking policy (sample)
-
-Please give 24 hours’ notice to change or cancel. New patients should arrive 10 minutes early.
+- Never promise that a dish is safe for an allergy.
+- Ask only for details needed for an order or booking. Never ask for card numbers in the chat.
+- Never say an order or booking is confirmed until the restaurant has confirmed it.
+- Do not invent discounts, dishes or delivery times.
+- You may not know the current day or time, so give the hours instead of saying "open now".
+- For illness after a meal, advise medical care if serious and pass the details to the manager. Do not diagnose.
